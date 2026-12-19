@@ -78,6 +78,16 @@ link, live:
 
 The app transmits nothing and sends nothing over the network.
 
+## Coming next: Skylark
+
+Skylark is a Mac and Windows app in the works that connects your computer to an Icom radio and puts Mondrian on the air. It also speaks FreeDV RADE V1 and V2, and works out by itself which one it is hearing. With Mondrian, the other station's callsign and distance appear along with the voice.
+
+[![Skylark, hearing a simulated Mondrian station](skylark.png)](https://ibelinp.github.io/mondrian-vocoder-demo/#skylark)
+
+**[Watch the video](https://ibelinp.github.io/mondrian-vocoder-demo/#skylark)**
+
+The video is 37 seconds of the app on its built-in practice radio: the stations and the band are simulated. While it is sending, you hear the voice going into the microphone. Skylark has not been used with a real radio yet, and there is no download yet.
+
 ## How it compares
 
 ![Speech quality against signal strength](quality.png)
@@ -121,7 +131,7 @@ loudness, and passed through the links above:
 
 | Voice | From |
 |---|---|
-| Irish woman (in the app) | CSTR VCTK Corpus 0.92, speaker p266, sentences 002 to 004 |
+| Irish woman (in the app and the Skylark video) | CSTR VCTK Corpus 0.92, speaker p266, sentences 002 to 004 |
 | Low-voiced man | LibriSpeech train-clean-360, speaker 7832, 7832-114468-0000 |
 | Polish man (in the app) | FLEURS, pl_pl, 5966558562634914374 |
 | Japanese woman | FLEURS, ja_jp, 18091133708988275999 |

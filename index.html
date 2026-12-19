@@ -37,6 +37,10 @@ a{color:#22418f} .get{display:inline-block;background:#22418f;color:#fff;padding
 <p>Send your own voice through a simulated HF link, live, and switch between Mondrian, ordinary SSB and FreeDV RADE V1 and V2. It transmits nothing. For macOS 13 or later, made for Apple silicon; an Intel version, without RADE, is inside but has not been tested.</p>
 <p><a class="get" href="https://github.com/ibelinp/mondrian-vocoder-demo/releases/latest">Download Mondrian for Mac</a></p>
 <img class="wide" src="app.png" alt="The Mondrian app">
+<h2 id="skylark">Coming next: Skylark</h2>
+<p>Skylark is a Mac and Windows app in the works that connects your computer to an Icom radio and puts Mondrian on the air. It also speaks FreeDV RADE V1 and V2, and works out by itself which one it is hearing. With Mondrian, the other station's callsign and distance appear along with the voice.</p>
+<video controls playsinline preload="none" poster="skylark.png" src="skylark.mp4"></video>
+<p class="small">The video is 37 seconds of the app on its built-in practice radio: the stations and the band are simulated. While it is sending, you hear the voice going into the microphone. Skylark has not been used with a real radio yet, and there is no download yet.</p>
 <h2>How it compares</h2>
 <img class="wide" src="quality.png" alt="Speech quality against signal strength for Mondrian, RADE and SSB, with noise, moderate fading and fast fading">
 <p>Narrowband PESQ, mean of 10 speakers, simulated. SSB has the same peak power as Mondrian, RADE the same average power. Scores below about 1.6 all mean mostly noise or broken speech.</p>
@@ -46,5 +50,5 @@ a{color:#22418f} .get{display:inline-block;background:#22418f;color:#fff;padding
 <p class="small">Wideband PESQ, 10 speakers, the same simulated channel and average power for all three, SNR in 3 kHz. Moderate fading is 1 Hz with paths 2 ms apart, fast fading 2 Hz and 4 ms. RADE V2 is still in beta test. Mondrian uses a wider signal: 2.4 kHz, against about 1.5 kHz for RADE V1 and 0.8 kHz for V2. There has been no listening test and no test on the air yet.</p>
 <h2>Escher, for VHF and UHF</h2>
 <p><a href="https://ibelinp.github.io/escher-vocoder-demo/"><b>Escher</b></a> is Mondrian's sister for VHF and UHF. Both turn speech into numbers that go straight on the air. Mondrian spreads them over 47 carriers in an SSB channel; Escher puts them in the phase of one carrier of constant strength, which is what FM transmitters need. <a href="https://ibelinp.github.io/escher-vocoder-demo/">Hear Escher</a></p>
-<p>Voices: LibriSpeech (speaker 7832) and FLEURS (Japanese), CC BY 4.0, processed. RADE is by David Rowe, Jean-Marc Valin and others (BSD license); they had no part in this page. <a href="https://github.com/ibelinp/mondrian-vocoder-demo">Details and credits</a></p>
+<p>Voices: LibriSpeech (speaker 7832), FLEURS (Japanese) and CSTR VCTK (speaker p266), CC BY 4.0, processed. RADE is by David Rowe, Jean-Marc Valin and others (BSD license); they had no part in this page. <a href="https://github.com/ibelinp/mondrian-vocoder-demo">Details and credits</a></p>
 </main></body></html>
