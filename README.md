@@ -13,7 +13,8 @@ It is a neural autoencoder: one network turns speech into numbers that go straig
 onto 47 carriers, and a second network turns what is received back into speech.
 There is no bitstream.
 
-This page is for listening: samples, a video and a Mac app.
+This page is for listening: samples, a video and a Mac app. The code and the trained weights
+are open source (MIT): **[mondrian-vocoder](https://github.com/ibelinp/mondrian-vocoder)**.
 
 ## Listen
 

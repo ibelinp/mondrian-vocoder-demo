@@ -41,6 +41,9 @@ a{color:#22418f} .get{display:inline-block;background:#22418f;color:#fff;padding
 <p>Skylark is a Mac and Windows app in the works that connects your computer to an Icom radio and puts Mondrian on the air. It also speaks FreeDV RADE V1 and V2, and works out by itself which one it is hearing. With Mondrian, the other station's callsign and distance appear along with the voice.</p>
 <video controls playsinline preload="none" poster="skylark.png" src="skylark.mp4"></video>
 <p class="small">The video is 37 seconds of the app on its built-in practice radio: the stations and the band are simulated. While it is sending, you hear the voice going into the microphone. Skylark has not been used with a real radio yet, and there is no download yet.</p>
+<h2>Open source</h2>
+<p>The C library, the trained weights, the Mac app and the signal specification are on GitHub, under the MIT license. Build it into your own program.</p>
+<p><a class="get" href="https://github.com/ibelinp/mondrian-vocoder">Get the code</a></p>
 <h2>How it compares</h2>
 <img class="wide" src="quality.png" alt="Speech quality against signal strength for Mondrian, RADE and SSB, with noise, moderate fading and fast fading">
 <p>Narrowband PESQ, mean of 10 speakers, simulated. SSB has the same peak power as Mondrian, RADE the same average power. Scores below about 1.6 all mean mostly noise or broken speech.</p>
