@@ -58,7 +58,7 @@ Simulated, 10 speakers, the same peak power for both, SNR in 3 kHz. SSB was trie
 | **Short delay** | 330 ms from mouth to ear, plus the radio and sound card |
 | **Light** | about 8% of one core of a recent Mac for sending and receiving together; a 60 MB model |
 
-From simulation. Nothing has been sent over the air yet.
+The figures are from simulation.
 
 ## Try it on a Mac
 
@@ -111,7 +111,7 @@ in moderate fading, below about -2 dB, RADE V2 scores better.
 | Fast fading, 10 dB SNR | **1.85** | 1.43 | 1.08 |
 | Moderate fading, -4 dB SNR | 1.15 | 1.10 | **1.24** |
 
-Wideband PESQ, 10 speakers, the same simulated channel and average power for all three, SNR in 3 kHz. Moderate fading is 1 Hz with paths 2 ms apart, fast fading 2 Hz and 4 ms. RADE V2 is still in beta test. Mondrian uses a wider signal: 2.4 kHz, against about 1.5 kHz for RADE V1 and 0.8 kHz for V2. There has been no listening test and no test on the air yet.
+Wideband PESQ, 10 speakers, the same simulated channel and average power for all three, SNR in 3 kHz. Moderate fading is 1 Hz with paths 2 ms apart, fast fading 2 Hz and 4 ms. RADE V2 is still in beta test. Mondrian uses a wider signal: 2.4 kHz, against about 1.5 kHz for RADE V1 and 0.8 kHz for V2. There has been no formal listening test.
 
 ## Escher, for VHF and UHF
 
