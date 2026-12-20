@@ -1,4 +1,4 @@
-# Mondrian by N4IP and Claude: hear it
+# Mondrian v1.0 by N4IP and Claude: hear it
 
 <img src="icon.png" width="120" align="right" alt="Mondrian icon">
 
@@ -81,7 +81,7 @@ The app transmits nothing and sends nothing over the network.
 
 ## Current version
 
-**Mondrian 1, weights 1.0** (19 December 2026), in the app and in the library. Stations using
+**Mondrian v1.0** (signal Mondrian 1, weights 1.0, 19 December 2026), in the app and in the library. Stations using
 Mondrian 1 can talk to each other, whatever the version of their app. The number changes only
 when old and new no longer understand each other: [weights and compatibility](https://github.com/ibelinp/mondrian-vocoder#weights-and-compatibility).
 
