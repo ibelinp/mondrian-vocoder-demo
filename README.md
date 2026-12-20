@@ -8,6 +8,8 @@
 Mondrian is neural digital voice for HF radio. Speech goes through an ordinary SSB
 transmitter as a 2.4 kHz wide signal, and comes back as clear speech at signal
 levels where SSB is mostly noise.
+It is made to sound like the person talking, without the robotic, buzzy
+sound common in digital vocoders.
 
 It is a neural autoencoder: one network turns speech into numbers that go straight
 onto 47 carriers, and a second network turns what is received back into speech.
