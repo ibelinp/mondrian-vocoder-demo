@@ -56,13 +56,13 @@ Simulated, 10 speakers, the same peak power for both, SNR in 3 kHz. SSB was trie
 | **Quiet** | no hiss between words or between overs |
 | **Says who is talking** | callsign and grid locator are sent along with the voice |
 | **Short delay** | 330 ms from mouth to ear, plus the radio and sound card |
-| **Light** | about 8% of one core of a recent Mac for sending and receiving together; a 60 MB model |
+| **Light** | about 8% of one core of a recent Mac for sending and receiving together; a 15 MB model |
 
 The figures are from simulation.
 
 ## Try it on a Mac
 
-**[Download Mondrian for Mac](../../releases/latest)** (80 MB, macOS 13 or later)
+**[Download Mondrian for Mac](../../releases/latest)** (36 MB, macOS 13 or later)
 
 Made for Apple silicon. An Intel version, without RADE, is inside, but has not been tested.
 
