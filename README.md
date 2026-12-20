@@ -107,7 +107,7 @@ Narrowband PESQ, mean of 10 speakers, simulated. SSB has the same peak power as 
 
 In simulation Mondrian scores ahead of FreeDV RADE V1 and V2 from about 0 dB SNR up,
 with and without fading. With noise at 2 to 5 dB SNR it reaches RADE's score with
-**2 to 5 dB less signal**. The lead is largest in fast fading. On the weakest signals
+**2 to 5 dB less signal**. The lead is largest in the fast fading test, because of its long path delay (4 ms). On the weakest signals
 in moderate fading, below about -2 dB, RADE V2 scores better.
 
 | PESQ, higher is better | Mondrian | RADE V1 | RADE V2 |
@@ -119,7 +119,7 @@ in moderate fading, below about -2 dB, RADE V2 scores better.
 | Fast fading, 10 dB SNR | **1.85** | 1.43 | 1.08 |
 | Moderate fading, -4 dB SNR | 1.15 | 1.10 | **1.24** |
 
-Wideband PESQ, 10 speakers, the same simulated channel and average power for all three, SNR in 3 kHz. Moderate fading is 1 Hz with paths 2 ms apart, fast fading 2 Hz and 4 ms. RADE V2 is still in beta test. Mondrian uses a wider signal: 2.4 kHz, against about 1.5 kHz for RADE V1 and 0.8 kHz for V2. There has been no formal listening test.
+Wideband PESQ, 10 speakers, the same simulated channel and average power for all three, SNR in 3 kHz. Moderate fading is 1 Hz with paths 2 ms apart, fast fading 2 Hz and 4 ms. RADE V2 was released in December 2026; these tests used its code of December 1. Mondrian uses a wider signal: 2.3 kHz, against about 2 kHz for RADE V1 and 0.82 kHz for V2. There has been no formal listening test.
 
 ## Escher, for VHF and UHF
 
