@@ -121,8 +121,9 @@ Wideband PESQ, 10 speakers, the same simulated channel and average power for all
 
 ## Escher, for VHF and UHF
 
-[**Escher**](https://ibelinp.github.io/escher-vocoder-demo/) is Mondrian's sister for VHF and UHF. Both turn speech into numbers that go straight on the air. Mondrian spreads them over 47 carriers in an SSB channel; Escher puts them in the phase of one carrier of constant strength, which is what FM transmitters need.
-It has its own [listening page](https://ibelinp.github.io/escher-vocoder-demo/) and Mac app.
+[**Escher**](https://ibelinp.github.io/escher-vocoder-demo/) is Mondrian's sister for VHF and UHF, and is based on it. Both turn speech into numbers that go straight on the air. Mondrian spreads them over 47 carriers in an SSB channel; Escher puts them in the phase of one carrier of constant strength, which is what FM transmitters need.
+It has its own [listening page](https://ibelinp.github.io/escher-vocoder-demo/) and Mac app, and the code is in
+[escher-vocoder](https://github.com/ibelinp/escher-vocoder).
 
 ## Credits
 
