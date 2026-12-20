@@ -79,6 +79,12 @@ link, live:
 
 The app transmits nothing and sends nothing over the network.
 
+## Current version
+
+**Mondrian 1, weights 1.0** (19 December 2026), in the app and in the library. Stations using
+Mondrian 1 can talk to each other, whatever the version of their app. The number changes only
+when old and new no longer understand each other: [weights and compatibility](https://github.com/ibelinp/mondrian-vocoder#weights-and-compatibility).
+
 ## Coming next: Skylark
 
 Skylark is a Mac and Windows app in the works that connects your computer to an Icom radio and puts Mondrian on the air. It also speaks FreeDV RADE V1 and V2, and works out by itself which one it is hearing. With Mondrian, the other station's callsign and distance appear along with the voice.
